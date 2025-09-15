@@ -8,13 +8,29 @@ public class AnimalTest {
         getUserInput();
         displayPets();
 
+        Animal animal1 = new Dog("Dog", "Luna");
+        Animal animal2 = new Lizard("Lizard", "John");
+        Animal animal3 = new Cat("Cat", "Johnny");
 
-        String welcomeMessage = "Welcome to thedadwa adoptived center!";
+        Animal[] array1 = new Animal[3];
+
+        array1[0] = animal1;
+        array1[1] = animal2;
+        array1[2] = animal3;
+
+        for (Animal a : array1){
+            System.out.println(a);
+        }
     }
-
 
     public static void getUserInput() {
         Scanner sc = new Scanner(System.in);
+        String welcomeMessage = "Welcome to the adoptive center!";
+
+        System.out.println(welcomeMessage);
+        System.out.println("How many animals would you like to register?: ");
+
+
 
 
     }
