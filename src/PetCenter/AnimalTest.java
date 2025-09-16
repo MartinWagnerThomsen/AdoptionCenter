@@ -30,12 +30,28 @@ public class AnimalTest {
         System.out.println(welcomeMessage);
         System.out.println("How many animals would you like to register?: ");
 
+        int amount = sc.nextInt();
+        sc.nextLine();
+
+        for (int i = 0; i < amount; i++){
+            System.out.println("What type of animal #" + (i + 1) + " (dog, cat, lizard): ");
+            String type = sc.nextLine().toLowerCase();
+
+            if (type.equals("dog") ||  type.equals("cat") || type.equals("lizard")){
+                System.out.println("you have registered " + type + ".");
+            } else  {
+                System.out.println("unvalid animal type.");
+            }
+        }
+
+
 
 
 
     }
 
     public static void displayPets() {
+
 
     }
 }
